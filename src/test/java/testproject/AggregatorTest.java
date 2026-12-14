@@ -33,7 +33,7 @@ public class AggregatorTest {
         Aggregator agr = new Aggregator();
         double val = 20;
         agr.addValue(val);
-        adr.reset();
+        agr.reset();
         assertThat(agr.getSum()).isZero();
     }
 
